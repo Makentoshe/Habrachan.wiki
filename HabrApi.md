@@ -2,7 +2,7 @@
 
 ## Log in using cookies
 GET https://habr.com/en/auth/login/   
-Redirects to GET https://account.habr.com/login/  
+Redirects to GET https://account.habr.com/login/?state={state}&consumer={consumer}&hl={hl}  
 Queries: 
 * state - query token received from https://habr.com/en/auth/login/ request
 * consumer - if not specified it will be "default". Also can be "habr" or "toster".
