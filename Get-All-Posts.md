@@ -1,8 +1,8 @@
 ### Request
 
-POST https://m.habr.com/kek/v1/articles/?sort=rating&page=1&fl=ru%2Cen&hl=en
-POST https://m.habr.com/kek/v1/articles/?date=day&sort=date&page=1&fl=ru%2Cen&hl=en 
-POST https://m.habr.com/kek/v1/articles/?custom=true&page=1&fl=ru%2Cen&hl=en 
+POST https://m.habr.com/kek/v1/articles/?sort=rating&page=1&fl=ru%2Cen&hl=en  
+POST https://m.habr.com/kek/v1/articles/?date=day&sort=date&page=1&fl=ru%2Cen&hl=en  
+POST https://m.habr.com/kek/v1/articles/?custom=true&page=1&fl=ru%2Cen&hl=en  
 
 ### Queries
 * sort - can be "rating", "date"
