@@ -6,7 +6,7 @@ POST https://m.habr.com/kek/v1/articles/?sort=rating&page=1&fl=ru%2Cen&hl=en
 * sort - can be "rating"
 * page - starts from 1
 * hl - can be "en" or "ru"
-* fl - always? "ru%2Cen"
+* fl - set "ru%2Cen" for viewing ru and en posts in one time
 
 ### Possible result
 ```json
