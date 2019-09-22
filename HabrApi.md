@@ -28,3 +28,6 @@ https://habr.com/{language}/rss/post/{id}/
 ## Api version
 GET https://habr.com/api/v1/version  
 {"version":1.1,"server_time":"2019-09-22T16:13:40+03:00"}
+
+## Api version alert
+GET https://habr.com/api/v1/version/app/android
