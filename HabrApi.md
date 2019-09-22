@@ -1,8 +1,19 @@
 # HabrApi
 
+## Log in using cookies
+GET https://habr.com/en/auth/login/   
+Redirects to GET https://account.habr.com/login/  
+Queries: 
+* state - query token received from https://habr.com/en/auth/login/ request
+* consumer - if not specified it will be "default". Also can be "habr" or "toster".
+* hl - can be "en_US" or "ru_RU". 
+
+POST https://account.habr.com/ajax/login/  
+Request performs a logging in. Returns an acc_sess_id cookie 
+
 ## All posts in a row
 
-https://habr.com/{language}/rss/all/ - returns an xml
+GET https://habr.com/{language}/rss/all/ - returns an xml
 
 {language} - can be "ru" or "en"
 
