@@ -1,12 +1,16 @@
 ### Request
 
 POST https://m.habr.com/kek/v1/articles/?sort=rating&page=1&fl=ru%2Cen&hl=en
+POST https://m.habr.com/kek/v1/articles/?date=day&sort=date&page=1&fl=ru%2Cen&hl=en 
+POST https://m.habr.com/kek/v1/articles/?custom=true&page=1&fl=ru%2Cen&hl=en 
 
 ### Queries
-* sort - can be "rating"
+* sort - can be "rating", "date"
 * page - starts from 1
 * hl - can be "en" or "ru"
 * fl - set "ru%2Cen" for viewing ru and en posts in one time
+* date - can be "day", "week" or "month"
+* custom - set "true" for a specified feed (must be use with authorization)
 
 ### Possible result
 ```json
