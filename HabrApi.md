@@ -15,6 +15,9 @@ Request performs a logging in. Returns an acc_sess_id cookie
 
 GET https://habr.com/{language}/rss/all/ - returns an xml
 
+## Api version
+GET https://habr.com/api/v1/version  
+{"version":1.1,"server_time":"2019-09-22T16:13:40+03:00"}
 {language} - can be "ru" or "en"
 
 ## Get specifying post
